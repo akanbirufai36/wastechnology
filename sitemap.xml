@@ -5,7 +5,7 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <!-- Homepage -->
   <url>
-    <loc>https://wastechnology.com.ng/</loc>
+    <loc>https://wastechnology.vercel.app/</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -13,7 +13,7 @@
 
   <!-- Online Store & Hardware Inventory -->
   <url>
-    <loc>https://wastechnology.com.ng/store.html</loc>
+    <loc>https://wastechnology.vercel.app/store.html</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -21,7 +21,7 @@
 
   <!-- Computer Repair & IT Services -->
   <url>
-    <loc>https://wastechnology.com.ng/services.html</loc>
+    <loc>https://wastechnology.vercel.app/services.html</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -29,7 +29,7 @@
 
   <!-- Wastech Technical Academy -->
   <url>
-    <loc>https://wastechnology.com.ng/academy.html</loc>
+    <loc>https://wastechnology.vercel.app/academy.html</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -37,7 +37,7 @@
 
   <!-- About Company & History -->
   <url>
-    <loc>https://wastechnology.com.ng/about.html</loc>
+    <loc>https://wastechnology.vercel.app/about.html</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -45,7 +45,7 @@
 
   <!-- Frequently Asked Questions -->
   <url>
-    <loc>https://wastechnology.com.ng/faqs.html</loc>
+    <loc>https://wastechnology.vercel.app/faqs.html</loc>
     <lastmod>2026-10-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
