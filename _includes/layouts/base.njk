@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ title | safe }}</title>
+    <meta name="title" content="{{ title | safe }}">
+    <meta name="description" content="{{ description | safe }}">
+    <meta name="keywords" content="{{ keywords | safe }}">
+    <meta name="author" content="Wastechnology Computers Engineering LTD">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#2563eb">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <link rel="canonical" href="{{ canonical }}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_NG">
+    <meta property="og:site_name" content="Wastechnology Computers">
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:title" content="{{ ogTitle | safe }}">
+    <meta property="og:description" content="{{ ogDescription | safe }}">
+    <meta property="og:image" content="https://wastechnology.vercel.app/assets/og-image.svg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ ogImageAlt | safe }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="{{ canonical }}">
+    <meta name="twitter:title" content="{{ ogTitle | safe }}">
+    <meta name="twitter:description" content="{{ twitterDescription | safe }}">
+    <meta name="twitter:image" content="https://wastechnology.vercel.app/assets/og-image.svg">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script type="application/ld+json">{{ schema | safe }}</script>
+</head>
+<body>
+    <div{{ wrapperAttrs | safe }}>
+        {% include "components/header.njk" %}
+        {{ content | safe }}
+        {% include "components/footer.njk" %}
+    </div>
+</body>
+</html>
