@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Host & Sitemap location
-Sitemap: https://wastechnology.com.ng/sitemap.xml
+Sitemap: https://wastechnology.vercel.app/sitemap.xml
