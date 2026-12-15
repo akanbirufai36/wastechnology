@@ -1,0 +1,17 @@
+<header>
+    <nav class="nav-links" aria-label="Main Navigation">
+        <div class="brand-logo">
+            <a href="/index.html" aria-label="Wastechnology Home">
+                <img src="/assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
+            </a>
+        </div>
+        <div class="nav-menu">
+            <a href="/index.html"{% if activePage == "index" %} class="active" aria-current="page"{% endif %}>Home</a>
+            <a href="/about.html"{% if activePage == "about" %} class="active" aria-current="page"{% endif %}>About</a>
+            <a href="/services.html"{% if activePage == "services" %} class="active" aria-current="page"{% endif %}>Services</a>
+            <a href="/faqs.html"{% if activePage == "faqs" %} class="active" aria-current="page"{% endif %}>FAQs</a>
+            <a href="/academy.html"{% if activePage == "academy" %} class="active" aria-current="page"{% endif %}>Academy</a>
+            <a href="/store.html"{% if activePage == "store" %} class="active" aria-current="page"{% endif %}>Store</a>
+        </div>
+    </nav>
+</header>
