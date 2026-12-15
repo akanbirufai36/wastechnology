@@ -47,77 +47,81 @@
 
     <!-- JSON-LD Structured Data (EducationalOrganization & Course) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Wastech Technical Academy",
+  "url": "https://wastechnology.com.ng/academy.html",
+  "description": "Practical computer hardware engineering and chip-level diagnostic training institute in Bwari, Abuja.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
+    "addressLocality": "Bwari",
+    "addressRegion": "Abuja FCT",
+    "addressCountry": "NG"
+  },
+  "hasCourse": [
     {
-      "@context": "https://schema.org",
-      "@type": "EducationalOrganization",
-      "name": "Wastech Technical Academy",
-      "url": "https://wastechnology.com.ng/academy.html",
-      "description": "Practical computer hardware engineering and chip-level diagnostic training institute in Bwari, Abuja.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
-        "addressLocality": "Bwari",
-        "addressRegion": "Abuja FCT",
-        "addressCountry": "NG"
-      },
-      "hasCourse": [
-        {
-          "@type": "Course",
-          "name": "Computer Hardware Engineering",
-          "description": "Desktop and laptop component diagnostics, PC assembly, and power supply repairs.",
-          "provider": {
-            "@type": "Organization",
-            "name": "Wastech Technical Academy"
-          }
-        },
-        {
-          "@type": "Course",
-          "name": "Chip-Level Laptop Repair",
-          "description": "Motherboard schematic analysis, SMD micro-soldering, and voltage tracing.",
-          "provider": {
-            "@type": "Organization",
-            "name": "Wastech Technical Academy"
-          }
-        },
-        {
-          "@type": "Course",
-          "name": "OS Deployment & Data Recovery",
-          "description": "Enterprise software staging, file recovery, and deep virus removal.",
-          "provider": {
-            "@type": "Organization",
-            "name": "Wastech Technical Academy"
-          }
-        }
-      ]
+      "@type": "Course",
+      "name": "Computer Hardware Engineering",
+      "description": "Desktop and laptop component diagnostics, PC assembly, and power supply repairs.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Wastech Technical Academy"
+      }
+    },
+    {
+      "@type": "Course",
+      "name": "Chip-Level Laptop Repair",
+      "description": "Motherboard schematic analysis, SMD micro-soldering, and voltage tracing.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Wastech Technical Academy"
+      }
+    },
+    {
+      "@type": "Course",
+      "name": "OS Deployment & Data Recovery",
+      "description": "Enterprise software staging, file recovery, and deep virus removal.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Wastech Technical Academy"
+      }
     }
+  ],
+  "@id": "https://wastechnology.com.ng/academy.html#organization",
+  "parentOrganization": {
+    "@id": "https://wastechnology.com.ng/#business"
+  }
+}
     </script>
 </head>
 
 <body>
     <div class="page" itemscope itemtype="https://schema.org/EducationalOrganization">
         <!-- Header & Semantic Navigation -->
-        <header role="banner">
-            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <header>
+            <nav class="nav-links" aria-label="Main Navigation">
                 <div class="brand-logo">
                     <a href="index.html" itemprop="url" aria-label="Wastechnology Home">
                         <img src="assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
                     </a>
                 </div>
-                <div class="nav-menu" role="menubar">
-                    <a href="index.html" role="menuitem">Home</a>
-                    <a href="about.html" role="menuitem">About</a>
-                    <a href="services.html" role="menuitem">Services</a>
-                    <a href="faqs.html" role="menuitem">FAQs</a>
-                    <a href="academy.html" class="active" aria-current="page" role="menuitem">Academy</a>
-                    <a href="store.html" role="menuitem">Store</a>
+                <div class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="faqs.html">FAQs</a>
+                    <a href="academy.html" class="active" aria-current="page">Academy</a>
+                    <a href="store.html">Store</a>
                 </div>
             </nav>
         </header>
 
         <!-- Main Landmark Content -->
-        <main role="main">
+        <main>
             <!-- Hero / Greeting -->
-            <section class="greeting" role="region" aria-labelledby="academy-hero">
+            <section class="greeting" aria-labelledby="academy-hero">
                 <div class="greeting-wrapper">
                     <span class="greeting-badge">Practical Tech Education</span>
                     <div class="greeting-content">
@@ -131,7 +135,7 @@
             </section>
 
             <!-- Programs & Courses Section with Microdata, Lazy Loading, and Alt Text -->
-            <section class="container" role="region" aria-labelledby="programs-title">
+            <section class="container" aria-labelledby="programs-title">
                 <div class="section-header">
                     <h2 id="programs-title">Vocational Training Tracks</h2>
                     <p>Designed for aspiring hardware technicians seeking commercial workshop experience.</p>
@@ -186,7 +190,7 @@
             </section>
 
             <!-- Learning Environment Highlights -->
-            <section class="container" role="region" aria-labelledby="highlights-heading" style="padding-top: 0;">
+            <section class="container" aria-labelledby="highlights-heading" style="padding-top: 0;">
                 <div class="card" style="background: var(--bg-accent-soft); border-color: var(--primary-subtle); padding: 2.5rem;">
                     <div style="max-width: 750px; margin: 0 auto; text-align: center;">
                         <span class="card-tag">Why Train With Wastech?</span>
@@ -203,7 +207,7 @@
         </main>
 
         <!-- Semantic Footer Landmark -->
-        <footer role="contentinfo">
+        <footer>
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-col">
