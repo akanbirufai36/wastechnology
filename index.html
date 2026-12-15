@@ -47,70 +47,77 @@
 
     <!-- JSON-LD Structured Data (Schema.org LocalBusiness) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ComputerStore",
+  "name": "Wastechnology Computers Engineering LTD",
+  "alternateName": "Wastech Computers",
+  "url": "https://wastechnology.com.ng/",
+  "logo": "https://wastechnology.com.ng/assets/logo.svg",
+  "image": "https://wastechnology.com.ng/assets/og-image.svg",
+  "description": "One of the premier computer engineering shops in Bwari, Abuja. Specializing in UK-used business and gaming laptops, chip-level laptop repairs, components, and practical tech training.",
+  "priceRange": "₦₦",
+  "founder": {
+    "@type": "Person",
+    "name": "Ahmed Abdulwasiu"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
+    "addressLocality": "Bwari",
+    "addressRegion": "Abuja FCT",
+    "addressCountry": "NG"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 9.2882,
+    "longitude": 7.3776
+  },
+  "openingHoursSpecification": [
     {
-      "@context": "https://schema.org",
-      "@type": "ComputerStore",
-      "name": "Wastechnology Computers Engineering LTD",
-      "alternateName": "Wastech Computers",
-      "url": "https://wastechnology.com.ng/",
-      "logo": "https://wastechnology.com.ng/assets/logo.svg",
-      "image": "https://wastechnology.com.ng/assets/og-image.svg",
-      "description": "One of the premier computer engineering shops in Bwari, Abuja. Specializing in UK-used business and gaming laptops, chip-level laptop repairs, components, and practical tech training.",
-      "telephone": "+2348000000000",
-      "priceRange": "₦₦",
-      "founder": {
-        "@type": "Person",
-        "name": "Ahmed Abdulwasiu"
-      },
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
-        "addressLocality": "Bwari",
-        "addressRegion": "Abuja FCT",
-        "addressCountry": "NG"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 9.2882,
-        "longitude": 7.3776
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          "opens": "08:30",
-          "closes": "18:30"
-        }
-      ]
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "08:30",
+      "closes": "18:30"
     }
+  ],
+  "@id": "https://wastechnology.com.ng/#business"
+}
     </script>
 </head>
 
 <body>
-    <div class="page" itemscope itemtype="https://schema.org/LocalBusiness">
+    <div class="page" itemscope itemtype="https://schema.org/LocalBusiness" itemid="https://wastechnology.com.ng/#business">
         <!-- Header & Semantic Navigation -->
-        <header role="banner">
-            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <header>
+            <nav class="nav-links" aria-label="Main Navigation">
                 <div class="brand-logo">
                     <a href="index.html" itemprop="url" aria-label="Wastechnology Home">
                         <img src="assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
                     </a>
                 </div>
-                <div class="nav-menu" role="menubar">
-                    <a href="index.html" class="active" aria-current="page" role="menuitem">Home</a>
-                    <a href="about.html" role="menuitem">About</a>
-                    <a href="services.html" role="menuitem">Services</a>
-                    <a href="faqs.html" role="menuitem">FAQs</a>
-                    <a href="academy.html" role="menuitem">Academy</a>
-                    <a href="store.html" role="menuitem">Store</a>
+                <div class="nav-menu">
+                    <a href="index.html" class="active" aria-current="page">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="faqs.html">FAQs</a>
+                    <a href="academy.html">Academy</a>
+                    <a href="store.html">Store</a>
                 </div>
             </nav>
         </header>
 
         <!-- Main Landmark Content -->
-        <main role="main">
+        <main>
             <!-- Hero / Greeting Section -->
-            <section class="greeting" role="region" aria-labelledby="hero-title">
+            <section class="greeting" aria-labelledby="hero-title">
                 <div class="greeting-wrapper">
                     <span class="greeting-badge" itemprop="award">★ Top-Rated Computer Shop &amp; Repair Center in Bwari</span>
                     <div class="greeting-content">
@@ -127,7 +134,7 @@
             </section>
 
             <!-- Highlights / Key Offerings with Lazy-Loaded Visuals and Alt Text -->
-            <section class="container" role="region" aria-labelledby="highlights-title">
+            <section class="container" aria-labelledby="highlights-title">
                 <div class="section-header">
                     <h2 id="highlights-title">Our Solutions &amp; Specialties</h2>
                     <p>Engineered diagnostics, premium hardware components, and industry-standard technical training.</p>
@@ -165,7 +172,7 @@
         </main>
 
         <!-- Semantic Footer Landmark -->
-        <footer role="contentinfo">
+        <footer>
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-col">
