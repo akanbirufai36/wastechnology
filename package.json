@@ -1,0 +1,12 @@
+{
+  "name": "wastechnology",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wastechnology Computers Engineering LTD website",
+  "scripts": {
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
