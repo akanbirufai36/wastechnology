@@ -47,66 +47,67 @@
 
     <!-- JSON-LD Structured Data (ItemList / Product Catalog) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Wastechnology Computer Store & Inventory",
-      "url": "https://wastechnology.com.ng/store.html",
-      "mainEntity": {
-        "@type": "ItemList",
-        "itemListElement": [
-          {
-            "@type": "Product",
-            "position": 1,
-            "name": "Random Access Memory (DDR3, DDR4, DDR5)",
-            "description": "High performance desktop and laptop RAM modules.",
-            "category": "Computer Memory"
-          },
-          {
-            "@type": "Product",
-            "position": 2,
-            "name": "Solid State Drives (NVMe M.2 & SATA 3.0)",
-            "description": "Fast flash storage drives for high-speed computing and OS acceleration.",
-            "category": "Computer Storage"
-          },
-          {
-            "@type": "Product",
-            "position": 3,
-            "name": "Certified UK-Used Laptops (HP, Dell, Lenovo, Asus)",
-            "description": "A-Grade business ultrabooks and gaming computers with warranty.",
-            "category": "Laptops & Notebooks"
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Wastechnology Computer Store & Inventory",
+  "url": "https://wastechnology.com.ng/store.html",
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Random Access Memory (DDR3, DDR4, DDR5)",
+        "url": "https://wastechnology.com.ng/store.html#ram"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Solid State Drives (NVMe M.2 & SATA 3.0)",
+        "url": "https://wastechnology.com.ng/store.html#ssd"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Certified UK-Used Laptops (HP, Dell, Lenovo, Asus)",
+        "url": "https://wastechnology.com.ng/store.html#hp"
       }
-    }
+    ]
+  },
+  "@id": "https://wastechnology.com.ng/store.html#webpage",
+  "publisher": {
+    "@id": "https://wastechnology.com.ng/#business"
+  }
+}
     </script>
 </head>
 
 <body>
-    <div class="page" itemscope itemtype="https://schema.org/LocalBusiness">
+    <div class="page" itemscope itemtype="https://schema.org/LocalBusiness" itemid="https://wastechnology.com.ng/#business">
         <!-- Header & Semantic Navigation -->
-        <header role="banner">
-            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <header>
+            <nav class="nav-links" aria-label="Main Navigation">
                 <div class="brand-logo">
                     <a href="index.html" itemprop="url" aria-label="Wastechnology Home">
                         <img src="assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
                     </a>
                 </div>
-                <div class="nav-menu" role="menubar">
-                    <a href="index.html" role="menuitem">Home</a>
-                    <a href="about.html" role="menuitem">About</a>
-                    <a href="services.html" role="menuitem">Services</a>
-                    <a href="faqs.html" role="menuitem">FAQs</a>
-                    <a href="academy.html" role="menuitem">Academy</a>
-                    <a href="store.html" class="active" aria-current="page" role="menuitem">Store</a>
+                <div class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="faqs.html">FAQs</a>
+                    <a href="academy.html">Academy</a>
+                    <a href="store.html" class="active" aria-current="page">Store</a>
                 </div>
             </nav>
         </header>
 
         <!-- Main Landmark Content -->
-        <main role="main">
+        <main>
             <!-- Greeting / Store Banner -->
-            <section class="greeting" role="region" aria-labelledby="store-hero">
+            <section class="greeting" aria-labelledby="store-hero">
                 <div class="greeting-wrapper">
                     <span class="greeting-badge">Verified Inventory &amp; Accessories</span>
                     <div class="greeting-content">
@@ -118,7 +119,7 @@
             </section>
 
             <!-- Storage Inventory Section -->
-            <section class="container" role="region" aria-labelledby="storage-title">
+            <section class="container" aria-labelledby="storage-title">
                 <div class="section-header">
                     <span class="card-tag">High Speed &amp; Reliable</span>
                     <h2 id="storage-title">Storage &amp; Memory Solutions</h2>
@@ -183,7 +184,7 @@
             </section>
 
             <!-- Laptops & Systems Inventory Section -->
-            <section class="container" role="region" aria-labelledby="laptops-title">
+            <section class="container" aria-labelledby="laptops-title">
                 <div class="section-header">
                     <span class="card-tag">Tested &amp; Certified</span>
                     <h2 id="laptops-title">UK-Used Laptops &amp; Ultrabooks</h2>
@@ -251,7 +252,7 @@
         </main>
 
         <!-- Semantic Footer Landmark -->
-        <footer role="contentinfo">
+        <footer>
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-col">

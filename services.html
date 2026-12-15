@@ -47,88 +47,90 @@
 
     <!-- JSON-LD Structured Data (Services) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "Computer & Laptop Hardware Repair",
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "Wastechnology Computers Engineering LTD",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
-          "addressLocality": "Bwari",
-          "addressRegion": "Abuja FCT",
-          "addressCountry": "NG"
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Computer & Laptop Hardware Repair",
+  "provider": {
+    "@type": "ComputerStore",
+    "name": "Wastechnology Computers Engineering LTD",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
+      "addressLocality": "Bwari",
+      "addressRegion": "Abuja FCT",
+      "addressCountry": "NG"
+    },
+    "@id": "https://wastechnology.com.ng/#business"
+  },
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Bwari, Abuja"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Computer Engineering Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Laptop & Desktop Motherboard Diagnostics & Repair"
         }
       },
-      "areaServed": {
-        "@type": "AdministrativeArea",
-        "name": "Bwari, Abuja"
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "UK-Used Computer Sales and Testing"
+        }
       },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Computer Engineering Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Laptop & Desktop Motherboard Diagnostics & Repair"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "UK-Used Computer Sales and Testing"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Operating System Installation & Virus Neutralization"
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Hardware Speed Upgrades (RAM & SSD)"
-            }
-          }
-        ]
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Operating System Installation & Virus Neutralization"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Hardware Speed Upgrades (RAM & SSD)"
+        }
       }
-    }
+    ]
+  },
+  "@id": "https://wastechnology.com.ng/services.html#service"
+}
     </script>
 </head>
 
 <body>
-    <div class="page" itemscope itemtype="https://schema.org/LocalBusiness">
+    <div class="page" itemscope itemtype="https://schema.org/LocalBusiness" itemid="https://wastechnology.com.ng/#business">
         <!-- Header & Semantic Navigation -->
-        <header role="banner">
-            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <header>
+            <nav class="nav-links" aria-label="Main Navigation">
                 <div class="brand-logo">
                     <a href="index.html" itemprop="url" aria-label="Wastechnology Home">
                         <img src="assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
                     </a>
                 </div>
-                <div class="nav-menu" role="menubar">
-                    <a href="index.html" role="menuitem">Home</a>
-                    <a href="about.html" role="menuitem">About</a>
-                    <a href="services.html" class="active" aria-current="page" role="menuitem">Services</a>
-                    <a href="faqs.html" role="menuitem">FAQs</a>
-                    <a href="academy.html" role="menuitem">Academy</a>
-                    <a href="store.html" role="menuitem">Store</a>
+                <div class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html" class="active" aria-current="page">Services</a>
+                    <a href="faqs.html">FAQs</a>
+                    <a href="academy.html">Academy</a>
+                    <a href="store.html">Store</a>
                 </div>
             </nav>
         </header>
 
         <!-- Main Landmark Content -->
-        <main role="main">
+        <main>
             <!-- Hero / Greeting -->
-            <section class="greeting" role="region" aria-labelledby="services-hero">
+            <section class="greeting" aria-labelledby="services-hero">
                 <div class="greeting-wrapper">
                     <span class="greeting-badge">Precision Engineering &amp; Maintenance</span>
                     <div class="greeting-content">
@@ -139,7 +141,7 @@
             </section>
 
             <!-- Services Grid with Microdata, Lazy-loaded Images, Alt Text -->
-            <section class="container" role="region" aria-labelledby="services-list-title">
+            <section class="container" aria-labelledby="services-list-title">
                 <div class="section-header">
                     <h2 id="services-list-title">Core Engineering Capabilities</h2>
                     <p>Every serviced machine undergoes rigorous multi-point testing before client handover.</p>
@@ -204,7 +206,7 @@
         </main>
 
         <!-- Semantic Footer Landmark -->
-        <footer role="contentinfo">
+        <footer>
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-col">

@@ -47,88 +47,92 @@
 
     <!-- JSON-LD Structured Data (FAQPage) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How long does a standard laptop diagnosis and repair take?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Routine diagnostics and minor repairs (such as OS installations, SSD/RAM upgrades, and keyboard replacements) are typically completed within 2 to 24 hours. Advanced motherboard micro-soldering or chip-level diagnostics usually take between 24 to 48 hours depending on parts availability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do your UK-used laptops come with a warranty?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. All UK-used computers sold at Wastechnology are stress-tested and certified. Each system includes our standard testing warranty covering hardware integrity, screen functionality, and battery health."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is my data safe during repairs and upgrades?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We maintain strict privacy and data confidentiality protocols. For storage upgrades or OS re-installations, we offer comprehensive data backup and transfer services to ensure your files and settings remain secure."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I upgrade my existing laptop's RAM and storage with you?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely! Bring your computer to our Glass Plaza workshop for a free compatibility assessment. We stock high-speed DDR3, DDR4, and DDR5 RAM, as well as SATA and NVMe M.2 SSDs."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the prerequisites to enroll in the Wastech Academy?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No prior technical background is required for beginner courses. Our instructors guide you from basic electronics and computer architecture all the way up to advanced troubleshooting, circuit diagnosis, and OS deployment."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Where exactly are you located in Bwari?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We are located at Glass Plaza, directly Opposite the JAMB Headquarters in Bwari, Abuja. We are open Mondays through Saturdays."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "How long does a standard laptop diagnosis and repair take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Routine diagnostics and minor repairs (such as OS installations, SSD/RAM upgrades, and keyboard replacements) are typically completed within 2 to 24 hours. Advanced motherboard micro-soldering or chip-level diagnostics usually take between 24 to 48 hours depending on parts availability."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do your UK-used laptops come with a warranty?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. All UK-used computers sold at Wastechnology are stress-tested and certified. Each system includes our standard testing warranty covering hardware integrity, screen functionality, and battery health."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is my data safe during repairs and upgrades?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We maintain strict privacy and data confidentiality protocols. For storage upgrades or OS re-installations, we offer comprehensive data backup and transfer services to ensure your files and settings remain secure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I upgrade my existing laptop's RAM and storage with you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely! Bring your computer to our Glass Plaza workshop for a free compatibility assessment. We stock high-speed DDR3, DDR4, and DDR5 RAM, as well as SATA and NVMe M.2 SSDs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the prerequisites to enroll in the Wastech Academy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No prior technical background is required for beginner courses. Our instructors guide you from basic electronics and computer architecture all the way up to advanced troubleshooting, circuit diagnosis, and OS deployment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where exactly are you located in Bwari?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We are located at Glass Plaza, directly Opposite the JAMB Headquarters in Bwari, Abuja. We are open Mondays through Saturdays."
+      }
     }
+  ],
+  "@id": "https://wastechnology.com.ng/faqs.html#webpage",
+  "publisher": {
+    "@id": "https://wastechnology.com.ng/#business"
+  }
+}
     </script>
 </head>
 
 <body>
     <div class="page" itemscope itemtype="https://schema.org/FAQPage">
         <!-- Header & Semantic Navigation -->
-        <header role="banner">
-            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <header>
+            <nav class="nav-links" aria-label="Main Navigation">
                 <div class="brand-logo">
                     <a href="index.html" itemprop="url" aria-label="Wastechnology Home">
                         <img src="assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
                     </a>
                 </div>
-                <div class="nav-menu" role="menubar">
-                    <a href="index.html" role="menuitem">Home</a>
-                    <a href="about.html" role="menuitem">About</a>
-                    <a href="services.html" role="menuitem">Services</a>
-                    <a href="faqs.html" class="active" aria-current="page" role="menuitem">FAQs</a>
-                    <a href="academy.html" role="menuitem">Academy</a>
-                    <a href="store.html" role="menuitem">Store</a>
+                <div class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="faqs.html" class="active" aria-current="page">FAQs</a>
+                    <a href="academy.html">Academy</a>
+                    <a href="store.html">Store</a>
                 </div>
             </nav>
         </header>
 
         <!-- Main Landmark Content -->
-        <main role="main">
+        <main>
             <!-- Hero Section -->
-            <section class="greeting" role="region" aria-labelledby="faqs-hero">
+            <section class="greeting" aria-labelledby="faqs-hero">
                 <div class="greeting-wrapper">
                     <span class="greeting-badge">Knowledge Base &amp; Customer Help</span>
                     <div class="greeting-content">
@@ -139,7 +143,7 @@
             </section>
 
             <!-- FAQ Accordion List with Pure HTML/CSS & Schema Microdata -->
-            <section class="container" role="region" aria-labelledby="faq-items-title">
+            <section class="container" aria-labelledby="faq-items-title">
                 <div class="section-header">
                     <h2 id="faq-items-title">Got Questions? We Have Answers.</h2>
                     <p>Click any topic below to expand detailed information.</p>
@@ -210,7 +214,7 @@
         </main>
 
         <!-- Semantic Footer Landmark -->
-        <footer role="contentinfo">
+        <footer>
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-col">
