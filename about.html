@@ -47,54 +47,56 @@
 
     <!-- JSON-LD Structured Data (AboutPage & Organization) -->
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "AboutPage",
-      "name": "About Wastechnology Computers",
-      "url": "https://wastechnology.com.ng/about.html",
-      "mainEntity": {
-        "@type": "LocalBusiness",
-        "name": "Wastechnology Computers Engineering LTD",
-        "founder": {
-          "@type": "Person",
-          "name": "Ahmed Abdulwasiu",
-          "jobTitle": "CEO & Lead Computer Engineer"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
-          "addressLocality": "Bwari",
-          "addressRegion": "Abuja FCT",
-          "addressCountry": "NG"
-        }
-      }
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About Wastechnology Computers",
+  "url": "https://wastechnology.com.ng/about.html",
+  "mainEntity": {
+    "@type": "LocalBusiness",
+    "name": "Wastechnology Computers Engineering LTD",
+    "founder": {
+      "@type": "Person",
+      "name": "Ahmed Abdulwasiu",
+      "jobTitle": "CEO & Lead Computer Engineer"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Glass Plaza, Opposite JAMB Headquarters",
+      "addressLocality": "Bwari",
+      "addressRegion": "Abuja FCT",
+      "addressCountry": "NG"
+    },
+    "@id": "https://wastechnology.com.ng/#business"
+  },
+  "@id": "https://wastechnology.com.ng/about.html#webpage"
+}
     </script>
 </head>
 
 <body>
     <div class="page about-page" itemscope itemtype="https://schema.org/LocalBusiness">
         <!-- Header & Semantic Navigation -->
-        <header role="banner">
-            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+        <header>
+            <nav class="nav-links" aria-label="Main Navigation">
                 <div class="brand-logo">
                     <a href="index.html" itemprop="url" aria-label="Wastechnology Home">
                         <img src="assets/logo.svg" alt="Wastechnology Computers Logo" width="180" height="42" decoding="async">
                     </a>
                 </div>
-                <div class="nav-menu" role="menubar">
-                    <a href="index.html" role="menuitem">Home</a>
-                    <a href="about.html" class="active" aria-current="page" role="menuitem">About</a>
-                    <a href="services.html" role="menuitem">Services</a>
-                    <a href="faqs.html" role="menuitem">FAQs</a>
-                    <a href="academy.html" role="menuitem">Academy</a>
-                    <a href="store.html" role="menuitem">Store</a>
+                <div class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="about.html" class="active" aria-current="page">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="faqs.html">FAQs</a>
+                    <a href="academy.html">Academy</a>
+                    <a href="store.html">Store</a>
                 </div>
             </nav>
         </header>
 
         <!-- Main Landmark Content -->
-        <main role="main" class="container">
+        <main class="container">
             <section class="section-header" style="margin-top: 3rem;">
                 <span class="greeting-badge">Our Heritage &amp; Mission</span>
                 <h1 itemprop="name">About Wastechnology Computers</h1>
@@ -102,7 +104,7 @@
             </section>
 
             <!-- Founder Section with Person Microdata -->
-            <section role="region" aria-labelledby="founder-heading">
+            <section aria-labelledby="founder-heading">
                 <div class="card" itemprop="founder" itemscope itemtype="https://schema.org/Person" style="margin-bottom: 2.5rem;">
                     <span class="card-tag">Founding Leadership</span>
                     <h2 id="founder-heading">The Genesis of Wastechnology</h2>
@@ -116,7 +118,7 @@
             </section>
 
             <!-- Timeline of Company Expansion -->
-            <section role="region" aria-labelledby="timeline-heading">
+            <section aria-labelledby="timeline-heading">
                 <div class="section-header">
                     <h2 id="timeline-heading">Growth Across Bwari</h2>
                     <p>Tracing the operational milestones that shaped our present headquarters.</p>
@@ -165,7 +167,7 @@
         </main>
 
         <!-- Semantic Footer Landmark -->
-        <footer role="contentinfo">
+        <footer>
             <div class="footer-container">
                 <div class="footer-grid">
                     <div class="footer-col">
